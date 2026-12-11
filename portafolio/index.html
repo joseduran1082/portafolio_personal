@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José Sebastián Durán · Sistemas IT & Desarrollo</title>
+  <meta name="description" content="Portafolio de José Sebastián Durán Mendoza: técnico de sistemas IT en Szendex y desarrollador Java en formación (DAM)." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // Aplica el tema guardado antes de pintar, para evitar parpadeo
+    (function () {
+      const t = localStorage.getItem("tema") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===== Cabecera ===== -->
+  <header class="header">
+    <div class="wrap header-in">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="" />
+        <span>jsduran<em>.dev</em></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#stack">Stack</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">
+          <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a href="assets/CV-Jose-Sebastian-Duran.pdf" download class="btn btn-sm">CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero en bento ===== -->
+    <section class="wrap bento">
+      <article class="tile tile-hero reveal">
+        <p class="eyebrow mono">// hola, soy</p>
+        <h1>José Sebastián<br />Durán <span class="hl">Mendoza</span></h1>
+        <p class="hero-sub">
+          Técnico de <strong>sistemas IT</strong> de día, desarrollador <strong>Java</strong> el resto del tiempo.
+          Me gusta que las cosas funcionen —el servidor, la red y también el código que corre encima.
+        </p>
+        <div class="hero-cta">
+          <a href="#proyectos" class="btn">Ver proyectos
+            <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contacto" class="btn btn-ghost">Hablemos</a>
+        </div>
+      </article>
+
+      <figure class="tile tile-photo reveal">
+        <img src="assets/foto.png" alt="José Sebastián Durán" />
+        <figcaption class="mono">Terrassa · ES</figcaption>
+      </figure>
+
+      <article class="tile tile-now reveal">
+        <p class="tile-label mono"><span class="live-dot"></span> Ahora mismo</p>
+        <p class="now-role">Sistemas IT</p>
+        <p class="now-company">@ Szendex</p>
+        <p class="now-extra">y cursando 2º de DAM</p>
+      </article>
+
+      <article class="tile tile-clock reveal">
+        <p class="tile-label mono">Hora local</p>
+        <p class="clock mono" id="clock">--:--</p>
+        <p class="clock-sub" id="clockSub">Terrassa, Barcelona</p>
+      </article>
+
+      <article class="tile tile-langs reveal">
+        <p class="tile-label mono">Idiomas</p>
+        <ul class="langs">
+          <li><span>Español</span><i style="--w:100%"></i></li>
+          <li><span>Català</span><i style="--w:85%"></i></li>
+          <li><span>English</span><i style="--w:40%"></i></li>
+        </ul>
+      </article>
+
+      <article class="tile tile-marquee reveal" aria-label="Tecnologías">
+        <div class="marquee mono">
+          <div class="marquee-track">
+            <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>MongoDB</span><span>Linux</span><span>Windows Server</span><span>Redes</span><span>Thymeleaf</span><span>Git</span><span>VirtualBox</span><span>Python</span>
+            <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>MongoDB</span><span>Linux</span><span>Windows Server</span><span>Redes</span><span>Thymeleaf</span><span>Git</span><span>VirtualBox</span><span>Python</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== Proyecto destacado ===== -->
+    <section id="proyectos" class="wrap section">
+      <div class="section-head reveal">
+        <span class="section-num mono">01</span>
+        <h2>Proyectos</h2>
+      </div>
+
+      <article class="featured reveal">
+        <div class="browser">
+          <div class="browser-bar">
+            <i></i><i></i><i></i>
+            <span class="mono">nothinganpri · /vehicles/disponibilitat</span>
+          </div>
+          <img src="assets/nothingan.png" alt="Pantalla de búsqueda de vehículos disponibles de Nothingan Pri" loading="lazy" />
+        </div>
+
+        <div class="featured-info">
+          <p class="kicker mono">Proyecto final · 2º DAM · Destacado</p>
+          <h3>Nothingan Pri — Lloguer de vehicles</h3>
+          <p>
+            ERP y CRM web para una empresa de alquiler de vehículos. Sustituye el papel y las llamadas por un sistema donde
+            clientes, vehículos y reservas quedan centralizados y registrados.
+          </p>
+          <ul class="feature-list">
+            <li><b>3 roles</b> con Spring Security: cliente, agente y administrador.</li>
+            <li><b>Reservas sin solapes</b>: búsqueda por fechas, categoría, precio y combustible, con cálculo de precio y fianza.</li>
+            <li><b>Entrega y retorno</b> documentados con fotos para comparar desperfectos.</li>
+            <li><b>Chatbot con IA</b> (Groq) que responde dudas a partir del contexto de la empresa.</li>
+            <li><b>Doble base de datos</b>: MySQL para los datos y MongoDB para el histórico.</li>
+          </ul>
+          <ul class="tags mono">
+            <li>Java 17</li><li>Spring Boot 3</li><li>Thymeleaf</li><li>Spring Security</li><li>JPA</li><li>MySQL</li><li>MongoDB</li><li>Groq API</li>
+          </ul>
+          <a href="https://gitlab.com/jsduran-group/lloguer_vehicles" target="_blank" rel="noopener" class="link-arrow">Ver en GitLab</a>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <a class="pcard reveal" href="https://portafoliojsduran-909386-f7789.web.app/Proyecto%20pagina%20empresa/html/Inici.html" target="_blank" rel="noopener">
+          <div class="pcard-cover cover-gaming"><span>GAMING<br />FORCE</span></div>
+          <div class="pcard-body">
+            <p class="kicker mono">Web · WordPress</p>
+            <h4>Web Gaming Force</h4>
+            <p>Web corporativa multilingüe (CA/ES/EN) para una empresa gamer de modding y mantenimiento.</p>
+          </div>
+          <span class="pcard-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="pcard reveal" href="https://github.com/joseduran1082/Proyectos-y-cosas-de-aprendizaje-/tree/main/JAVA" target="_blank" rel="noopener">
+          <div class="pcard-cover cover-code mono">
+            <span><i>try</i> (Connection c = ds.get()) {</span>
+            <span>&nbsp;&nbsp;repo.save(cliente);</span>
+            <span>}</span>
+          </div>
+          <div class="pcard-body">
+            <p class="kicker mono">Java · JDBC</p>
+            <h4>CRUD con JDBC</h4>
+            <p>Aplicación Java conectada a MySQL que gestiona conexiones y operaciones CRUD.</p>
+          </div>
+          <span class="pcard-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="pcard reveal" href="https://github.com/joseduran1082/Proyectos-y-cosas-de-aprendizaje-/tree/main/MySQL" target="_blank" rel="noopener">
+          <div class="pcard-cover cover-code mono">
+            <span><i>CREATE TRIGGER</i> trg_stock</span>
+            <span>&nbsp;&nbsp;<i>AFTER INSERT ON</i> ventas</span>
+            <span>&nbsp;&nbsp;<i>FOR EACH ROW</i> …</span>
+          </div>
+          <div class="pcard-body">
+            <p class="kicker mono">SQL</p>
+            <h4>MySQL avanzado</h4>
+            <p>Funciones, triggers y procedimientos almacenados para lógica de datos compleja.</p>
+          </div>
+          <span class="pcard-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="pcard reveal" href="https://github.com/joseduran1082/Proyectos-y-cosas-de-aprendizaje-/tree/main/DIA" target="_blank" rel="noopener">
+          <div class="pcard-cover"><img src="assets/uml.png" alt="" loading="lazy" /></div>
+          <div class="pcard-body">
+            <p class="kicker mono">Diseño · UML</p>
+            <h4>Modelo de datos UML</h4>
+            <p>Diagrama de clases para una plataforma de publicación de vídeos.</p>
+          </div>
+          <span class="pcard-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <div class="pcard reveal">
+          <div class="pcard-cover cover-code mono">
+            <span><b>$</b> systemctl status nginx</span>
+            <span class="ok">● active (running)</span>
+            <span><b>$</b> VBoxManage list runningvms</span>
+          </div>
+          <div class="pcard-body">
+            <p class="kicker mono">Sistemas</p>
+            <h4>Servidor casero</h4>
+            <p>Linux con Apache/Nginx, máquinas virtuales y pruebas de backup y restauración.</p>
+          </div>
+        </div>
+
+        <div class="pcard reveal">
+          <div class="pcard-cover"><img src="assets/onshape.png" alt="" loading="lazy" /></div>
+          <div class="pcard-body">
+            <p class="kicker mono">3D · CAD</p>
+            <h4>Diseño 3D en Onshape</h4>
+            <p>Modelado de piezas mecánicas y prototipos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Trayectoria ===== -->
+    <section id="trayectoria" class="wrap section">
+      <div class="section-head reveal">
+        <span class="section-num mono">02</span>
+        <h2>Trayectoria</h2>
+      </div>
+
+      <ol class="path">
+        <li class="step reveal">
+          <span class="step-tag mono">Formación</span>
+          <h3>Técnico en SMR</h3>
+          <p class="step-where">Institut Nicolau Copèrnic</p>
+          <p>Sistemas operativos, redes, servidores, montaje de equipos y virtualización.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-tag mono">Prácticas</span>
+          <h3>Servicio técnico</h3>
+          <p class="step-where">IMAT Informática · Matadepera</p>
+          <p>Diagnóstico y reparación de equipos, atención al cliente y venta.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-tag mono">En curso</span>
+          <h3>Grado superior DAM</h3>
+          <p class="step-where">Institut Nicolau Copèrnic</p>
+          <p>Java, Spring Boot, bases de datos relacionales y NoSQL, y diseño de software.</p>
+        </li>
+        <li class="step step-now reveal">
+          <span class="step-tag mono"><span class="live-dot"></span> Actual</span>
+          <h3>Sistemas IT</h3>
+          <p class="step-where">Szendex</p>
+          <p>Administración y soporte de la infraestructura informática de la empresa.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== Stack ===== -->
+    <section id="stack" class="wrap section">
+      <div class="section-head reveal">
+        <span class="section-num mono">03</span>
+        <h2>Stack</h2>
+      </div>
+
+      <div class="stack">
+        <div class="stack-col reveal">
+          <h3><span class="mono">&lt;/&gt;</span> Desarrollo</h3>
+          <ul>
+            <li>Java</li><li>Spring Boot</li><li>Thymeleaf</li><li>JDBC / JPA</li><li>Python</li><li>HTML / CSS</li><li>UML</li>
+          </ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3><span class="mono">{db}</span> Datos</h3>
+          <ul>
+            <li>MySQL</li><li>MongoDB</li><li>Triggers y procedimientos</li><li>Modelado de datos</li>
+          </ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3><span class="mono">~$</span> Sistemas</h3>
+          <ul>
+            <li>Linux / Ubuntu</li><li>Windows Server</li><li>Redes LAN</li><li>VirtualBox</li><li>Apache / Nginx</li><li>Backups</li><li>Soporte técnico</li>
+          </ul>
+        </div>
+        <div class="stack-col reveal">
+          <h3><span class="mono">#</span> Herramientas</h3>
+          <ul>
+            <li>Git · GitHub · GitLab</li><li>NetBeans</li><li>VS Code</li><li>WordPress</li><li>Onshape</li><li>GIMP</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section id="contacto" class="wrap section">
+      <div class="cta reveal">
+        <div class="cta-text">
+          <p class="eyebrow mono">// contacto</p>
+          <h2>¿Tienes un proyecto<br />o una idea?</h2>
+          <p>Escríbeme y lo hablamos.</p>
+        </div>
+        <div class="cta-links">
+          <a href="mailto:joseduranmendoza6@gmail.com" class="cta-row">
+            <span class="mono">Email</span>joseduranmendoza6@gmail.com<b>→</b>
+          </a>
+          <a href="tel:+34611478940" class="cta-row">
+            <span class="mono">Teléfono</span>+34 611 47 89 40<b>→</b>
+          </a>
+          <a href="https://github.com/joseduran1082" target="_blank" rel="noopener" class="cta-row">
+            <span class="mono">GitHub</span>@joseduran1082<b>→</b>
+          </a>
+          <a href="assets/CV-Jose-Sebastian-Duran.pdf" download class="cta-row">
+            <span class="mono">CV</span>Descargar PDF<b>↓</b>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> José Sebastián Durán Mendoza</span>
+    <span class="mono">Hecho a mano con HTML, CSS y JS</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
