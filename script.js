@@ -46,3 +46,28 @@ const io = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.1 });
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+// ---------- Luz que sigue al ratón (el CSS solo la muestra en modo oscuro) ----------
+if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
+  let frame = null, last = null, card = null;
+  const glowSel = ".tile, .featured, .pcard, .stack-col";
+  addEventListener("pointermove", (e) => {
+    last = e;
+    if (frame) return;
+    frame = requestAnimationFrame(() => {
+      frame = null;
+      root.style.setProperty("--mx", `${last.clientX}px`);
+      root.style.setProperty("--my", `${last.clientY}px`);
+      root.style.setProperty("--glow", "1");
+      const target = last.target.closest?.(glowSel);
+      if (card && card !== target) { card.style.removeProperty("--x"); card.style.removeProperty("--y"); }
+      card = target;
+      if (card) {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--x", `${last.clientX - r.left}px`);
+        card.style.setProperty("--y", `${last.clientY - r.top}px`);
+      }
+    });
+  }, { passive: true });
+  document.addEventListener("pointerleave", () => root.style.setProperty("--glow", "0"));
+}
